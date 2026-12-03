@@ -1,11 +1,85 @@
-body {width: 528;
-height: 644;
-gap: 24px;
-angle: 0 deg;
-opacity: 1;
-}
 
-.div {width: 528;
-height: 644;
-gap: 24px;
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+   body
+   {font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #292524;
+   background-color: #F5F5F5;
+   display: flex;
+   justify-content: center;
+   min-height: 100vh;
+   }  
+ .header {font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 125%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #292524;
+   background-color: #F5F5F5;
 }
+ 
+ .container {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    min-height: 100vh;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px  15px;
+    overflow: hidden;
+ }
+ .form-container {flex:1;
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   
+   font-family: Poppins;
+   font-weight: 600;
+   font-style: SemiBold;
+   font-size: 16px;
+   line-height: 125%;
+   letter-spacing: 0%;
+   vertical-align: middle;
+
+   }
+ .h1 {
+   width: 528px;
+   height: 30px;
+   
+   opacity: 1;
+   font-family: 'Poppins';
+   font-style: normal;
+   font-weight: 600;
+   font-size: 24px;
+   line-height: 125%;
+
+   display: flex;
+   align-items: center;
+
+   color: #292524;
+
+   flex: none;
+   order: 0;
+   align-self: stretch;
+   flex-grow: 0;
+
+ }
+ .image-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #2135a6;
+    border-radius: 12px;
+    padding: 20px;
+ }
