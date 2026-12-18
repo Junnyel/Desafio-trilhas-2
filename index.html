@@ -7,21 +7,25 @@
     <link rel="stylesheet" href="style.css">
 </head>  
 <body>
-    <header>
-        <h1>Formulário de Inscrição</h1>
-    </header>
+
     <main class="container">
             <section class="form-container">
-                <h1>Informacoes do  Participante</h1>
-                <p class="subtitle">Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+                 <h1>Formulário de Inscrição</h1>
+                 <p class="subtitle">Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+                
+                 <h2>Informações do Participante</h2>
+                
 
-    
+        <div class="label-container"> 
         <label for="nome">Nome Completo:</label>
         <input 
             type="text"
             id="nome" 
             name="nome" required
             placeholder="Maria Silva" >
+            <span id="name-rule">O nome deve ter pelo menos 7 caracteres</span>
+        
+    
 
         <label for="data">Data de Nascimento:</label>
         <input 
@@ -29,6 +33,7 @@
             id="data" 
             name="data" required
             placeholder="06/05/2000">
+           <span id="date-rule">A data de nascimento deve ser válida e o participante deve ter pelo menos 18 anos</span> 
 
         <label for="cpf">CPF:</label>
         <input 
@@ -36,6 +41,8 @@
             id="cpf" 
             name="cpf" required
             placeholder="123.456.789-00">
+            <span id="cpf-rule">O CPF deve ser válido</span>
+            
           <label for="genero">Gênero:</label>
         <select id="genero" name="genero" required>
             <option value="">Selecione</option>
@@ -48,29 +55,36 @@
             id="email" 
             name="email" required
             placeholder="daianesilva@gmail.com">
-            <span> Insira um e-mail valido </span>
+            <span id="email-rule">Insira um endereço de e-mail válido</span>
+        
         <label for="telefone">Telefone:</label>
         <input 
             type="tel" 
             id="telefone" 
             name="telefone" required
             placeholder="(00) 00000-0000">
-            <span> Insira um telefone valido </span>
-    </div>
-     <input type="checkbox" id="aceito" name="termos" value="sim">
-     <label for="aceito">Declaro que li e concordo com os Termos e Condições e com a Politica de Privacidade</label>
+            <span id="telefone-rule">Insira um número de telefone válido</span>
+      
+            <div class=" terms">
+            <input type="checkbox" id="termos" name="termos" required />
+    <label for="termos">Declaro que li e concordo com os <a href="#" >Termos e Condições</a> e com a <a href="#">Política de Privacidade</a></label>
+     </label>
+     </div>
 
-    <div class="button">
-        <button type="submit">Cancelar</button>
-    
-        <button type="submit">Fazer inscriçãos</button>
+    <div class="form-actions">
+
+         <button type="button" class="btn-cancelar">Cancelar</button>
+       
+        <button type="submit" class="btn-submit">Fazer inscriçãos</button>
     </div>
+
 </section>
 <aside class="image-container">
     <img src="assets/Ilustration.png" alt="Ilustraçao" class="ilustracao">
     <img src="assets/logo-trilhas-inova.png" alt="Logo" class="logo">
 </aside>
     <script src="script.js"></script>
+    
 </body>
 
 </html>
