@@ -255,34 +255,5 @@ select {
   }
 }
 
-.validRule{ min-height: 0;
-  margin-top: 6px;
-  font-size: 0.8rem;
-  color: #1e8e3e;
-}}
-.invalidRule {
-  min-height: 0;
-  margin-top: 6px;
-  font-size: 0.8rem;
-  color: #d93025;
-}
 
-input.invalid,
-select.invalid {
-  border-color: #d93025;
-}
-
-
-.success {
-  display: none;
-  margin-top: 16px;
-  padding: 12px 14px;
-  font-size: 0.9rem;
-  color: #14532d;
-  background: #e6f4ea;
-  border-radius: 8px;
-}
-
-.success.show {
-  display: block;
 }
