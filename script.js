@@ -70,7 +70,7 @@ telefoneInput.addEventListener("input", () => {
     const value = telefoneInput.value;
     console.log(value);
 const telefoneRegex = /^\(?\d{2}\)?[\s-]?\d{4,5}-?\d{4}$/;
-const telefoneIsValid = telefoneRegex.test(value);
+const telefoneIsValid = telefonegex.test(value);
 if (telefoneIsValid) 
     {
         telefoneRule.classList.add("validRule")
@@ -79,3 +79,4 @@ if (telefoneIsValid)
         telefoneRule.classList.add("invalidRule")
         telefoneRule.classList.remove("validRule")
 }});
+
